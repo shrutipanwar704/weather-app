@@ -1,32 +1,34 @@
 Weather App (React) 🌤️
 
-A simple React application that shows real-time weather information for any city using a weather API.
+A simple and fast React application that shows real-time weather information for any city using a weather API.
+
+🔗 Live Link
+
+👉 https://weather-app-9glx.onrender.com/
 
 ✨ Features
 
-Search weather by city name
+Search weather by city
 
 Shows temperature, humidity & wind speed
 
 Clean UI using Material UI
 
-Fetches live weather data
+React Hooks (useState)
 
-Built with React Hooks (useState, etc.)
+Real-time data fetching
 
 🛠️ Tech Stack
 
 React.js
 
-Material UI
-
 CSS
 
 Fetch API
 
-Weather API (OpenWeatherMap or your chosen API)
+Weather API 
 
-🚀 Installation
+🚀 Installation & Setup
 1️⃣ Clone the repository
 git clone https://github.com/shrutipanwar704/weather-app.git
 cd weather-app
@@ -37,14 +39,10 @@ npm install
 3️⃣ Start the project
 npm start
 
-
-(API key is already added inside your code since the repo is private)
-
 📖 How to Use
 
 Enter a city name
 
-Click Search
+Click on Search
 
-View weather details instantly
-
+Instantly see the weather details
