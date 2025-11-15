@@ -31,7 +31,7 @@ Weather API
 🚀 Installation & Setup
 1️⃣ Clone the repository
 git clone https://github.com/shrutipanwar704/weather-app.git
-cd weather-app
+
 
 2️⃣ Install dependencies
 npm install
